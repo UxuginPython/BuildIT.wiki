@@ -1,0 +1,1 @@
+BuildIT v1.5 is a version of BuildIT that was never released. It was supposed to add multithreading, but it turns out tkinter doesn't support it. Thus, v1.5 vas canceled. v1.6.0 was released instead.
